@@ -89,8 +89,8 @@
       "zip": "https://tommyfac.ccwu.cc/tomguo/faguo-1.0.0.zip",
       "size": 9058,
       "available": true,
-      "state": "retired",
-      "reason": "域名 xzyx168.com 已无 DNS 解析，站点关闭",
+      "state": "active",
+      "reason": "",
       "minAppVersion": "",
       "replacedBy": ""
     },
@@ -269,8 +269,8 @@
       "zip": "https://tommyfac.ccwu.cc/tomguo/jcydm-1.0.0.zip",
       "size": 7488,
       "available": true,
-      "state": "retired",
-      "reason": "域名 jcydm.com 已挂牌出售，站点关闭",
+      "state": "active",
+      "reason": "",
       "minAppVersion": "",
       "replacedBy": ""
     },
@@ -358,8 +358,8 @@
       "zip": "https://tommyfac.ccwu.cc/tomguo/wangguo-1.0.0.zip",
       "size": 9034,
       "available": true,
-      "state": "retired",
-      "reason": "站点启用 Cloudflare JS 挑战，模块环境无法通过",
+      "state": "active",
+      "reason": "",
       "minAppVersion": "",
       "replacedBy": ""
     },
@@ -380,8 +380,8 @@
       "zip": "https://tommyfac.ccwu.cc/tomguo/wuguo-1.0.0.zip",
       "size": 9175,
       "available": true,
-      "state": "retired",
-      "reason": "站点启用 Cloudflare JS 挑战，模块环境无法通过",
+      "state": "active",
+      "reason": "",
       "minAppVersion": "",
       "replacedBy": ""
     },
