@@ -5,6 +5,28 @@
   "schema": 2,
   "plugins": [
     {
+      "id": "51duanju",
+      "name": "51短剧",
+      "version": "1.0.0",
+      "description": "51短剧：迁移自内置实现。",
+      "minApi": 0,
+      "adult": true,
+      "capabilities": [
+        "cover"
+      ],
+      "hosts": [
+        "www.51duanju.com"
+      ],
+      "mainSha256": "8f6ef21e759135b16d6983be9b35e27b1c08897a3a1e2a61cd6283ab3d8ac91c",
+      "zip": "https://tommyfac.ccwu.cc/tomguo/51duanju-1.0.0.zip",
+      "size": 8360,
+      "available": true,
+      "state": "active",
+      "reason": "",
+      "minAppVersion": "",
+      "replacedBy": ""
+    },
+    {
       "id": "huakui",
       "name": "花魁短剧",
       "version": "1.0.0",
@@ -29,19 +51,27 @@
     {
       "id": "huangguo-official",
       "name": "黄果官网",
-      "version": "1.0.0",
+      "version": "1.2.0",
       "description": "黄果官网：本站为隐藏入口站源，模块按实测 HTML/RSC 结构解析目录、详情与播放。",
       "minApi": 0,
       "adult": true,
       "capabilities": [
-        "cover"
+        "catalog",
+        "search",
+        "detail",
+        "resolve"
       ],
       "hosts": [
-        "falpius.com"
+        "huangguoai.io",
+        "yd-lphu-hls.tjyyjk.cn",
+        "pic.qnlycc.cn",
+        "tp2.qnlycc.cn",
+        "tp3.qnlycc.cn",
+        "huangguoai.com"
       ],
-      "mainSha256": "4f900577c0edfd0b34e57ec6dd0ae49541d16b5f096154ecdf7690c4e7811025",
-      "zip": "https://tommyfac.ccwu.cc/tomguo/huangguo-official-1.0.0.zip",
-      "size": 10416,
+      "mainSha256": "6ed4760f1c835fd1cdc13ecb5dff7efc57adb6c509c950cf245e415eb1cead30",
+      "zip": "https://tommyfac.ccwu.cc/tomguo/huangguo-official-1.2.0.zip",
+      "size": 6036,
       "available": true,
       "state": "active",
       "reason": "",
